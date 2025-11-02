@@ -1,0 +1,15 @@
+[
+  {
+    "id": "alice_farm",
+    "name": "Alice Farm",
+    "center_coords": [225, 325],
+    "polygon_coords": [
+      [150, 250],
+      [300, 250],
+      [300, 400],
+      [150, 400],
+      [150, 250]
+    ],
+    "default_zoom": 5
+  }
+]

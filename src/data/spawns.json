@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "type": "cash_register",
+    "compound_id": "alice_farm",
+    "compound": "Alice Farm",
+    "map_coords": [200, 300],
+    "image_path": "/images/compounds/alice_farm/cash_1.jpg",
+    "description": "Caja registradora en el granero principal"
+  },
+  {
+    "id": 2,
+    "type": "ammo_box",
+    "compound_id": "alice_farm",
+    "compound": "Alice Farm",
+    "map_coords": [250, 350],
+    "image_path": "/images/compounds/alice_farm/ammo_1.jpg",
+    "description": "Caja de munición cerca de la casa"
+  },
+  {
+    "id": 3,
+    "type": "cash_register",
+    "compound_id": "alice_farm",
+    "compound": "Alice Farm",
+    "map_coords": [220, 320],
+    "image_path": "/images/compounds/alice_farm/cash_2.jpg",
+    "description": "Caja registradora en la tienda"
+  }
+]
